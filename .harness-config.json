@@ -24,5 +24,14 @@
       "excludePaths": ["upstream/", "build/", "dist/", ".venv/", "docs-site/node_modules/"],
       "auditCommand": "npm --prefix docs-site audit --audit-level=high"
     }
+  },
+  "python": {
+    "allow": [
+      {
+        "path": "docker/ros2/Dockerfile",
+        "count": 1,
+        "reason": "ROS 2 Jazzy runs on the image's system Python: rclpy, colcon and the apt-installed ROS packages live there, and strido-core is installed beside them with --no-deps. A venv would hide them from the nodes."
+      }
+    ]
   }
 }

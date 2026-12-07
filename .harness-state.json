@@ -1,7 +1,23 @@
 {
   "harness": ".harness",
-  "commit": "8726119beebbad61b98ef62e7182d570590fa171",
+  "commit": "724d58d2a6139a9b82fae949eee384093a1d3a4b",
   "profile": "checks",
+  "modules": [
+    "ui-sdk",
+    "modern-web-guidance"
+  ],
+  "mcp": {
+    "playwright": {
+      "command": ".harness/.agents/scripts/mcp-launch.mjs",
+      "args": [
+        "playwright-mcp",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ]
+    }
+  },
   "artifacts": [
     {
       "path": ".harness-config.json",
@@ -128,12 +144,40 @@
       "kind": "symlink"
     },
     {
+      "path": ".claude/skills/ui-sdk",
+      "kind": "symlink"
+    },
+    {
+      "path": ".agents/skills/ui-sdk",
+      "kind": "symlink"
+    },
+    {
+      "path": ".claude/skills/modern-web-guidance",
+      "kind": "symlink"
+    },
+    {
+      "path": ".agents/skills/modern-web-guidance",
+      "kind": "symlink"
+    },
+    {
       "path": ".claude/agents/reviewer.md",
       "kind": "symlink"
     },
     {
       "path": ".codex/agents/reviewer.toml",
       "kind": "symlink"
+    },
+    {
+      "path": ".omp/agents/reviewer.md",
+      "kind": "symlink"
+    },
+    {
+      "path": ".omp/extensions/harness-guards.js",
+      "kind": "copy"
+    },
+    {
+      "path": ".omp/config.yml",
+      "kind": "managed"
     }
   ]
 }
