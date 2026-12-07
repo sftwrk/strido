@@ -57,6 +57,7 @@ Compare Quadruped Robots.pdf
 
 # harness:begin
 .codegraph/
+.playwright-mcp/
 .claude/settings.local.json
 .claude/scheduled_tasks.lock
 auth.json

@@ -21,6 +21,16 @@
         "strido",
         "mcp"
       ]
+    },
+    "playwright": {
+      "command": ".harness/.agents/scripts/mcp-launch.mjs",
+      "args": [
+        "playwright-mcp",
+        "--browser",
+        "chromium",
+        "--headless",
+        "--isolated"
+      ]
     }
   }
 }
