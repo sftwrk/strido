@@ -61,6 +61,7 @@ Compare Quadruped Robots.pdf
 .claude/settings.local.json
 .claude/scheduled_tasks.lock
 auth.json
+tmp/worktrees/
 # harness:end
 
 # Python coverage data

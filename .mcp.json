@@ -9,10 +9,6 @@
         "."
       ]
     },
-    "workos": {
-      "type": "http",
-      "url": "https://mcp.workos.com/mcp"
-    },
     "strido-hardware": {
       "command": "uv",
       "args": [
